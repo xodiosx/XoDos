@@ -1,8 +1,8 @@
 <!-- Improved compatibility of back t<!-- Improved compatibility of back to top link: See:  -->
 <a id="readme-top"></a>
 
-# [🔥XoDos Rebirth link🔥](https://github.com/xodiosx/XoDos2)
-XoDos rebirth is the second version of XoDos original but different app and features and has active development
+# [🔥XoDos Ark link⛵](https://github.com/xodiosx/XoDos-Ark)
+XoDos Ark is the new version of XoDos original but different app and features and has active development
 <!-- PROJECT SHIELDS -->
 
 
